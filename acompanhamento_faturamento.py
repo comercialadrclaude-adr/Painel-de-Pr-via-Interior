@@ -9,8 +9,8 @@ ORIGEM DOS ARQUIVOS (ajuste MODO_ORIGEM abaixo ou use --modo):
   "local"  → (PC) abre a janela para selecionar a pasta
 
 Uso no PC:      python acompanhamento_faturamento.py            (ou --pasta CAMINHO)
-Uso no Colab:   !git clone https://github.com/raniere3000-tech/analise-faturamento-agua-esgoto
-                %cd analise-faturamento-agua-esgoto
+Uso no Colab:   !git clone https://github.com/comercialadrclaude-adr/Painel-de-Pr-via-Interior
+                %cd Painel-de-Pr-via-Interior
                 !pip install -q xlsxwriter
                 %run acompanhamento_faturamento.py
 """
